@@ -1,0 +1,11 @@
+{
+  "meta": {
+    "title": "OneBot 11 extension",
+    "description": "Sessions, persona and individually switchable features on top of the OneBot 11 channel: message routing into DSH sessions where the model replies with tools, persona and the fixed safety floor, group admin and profile likes, and re-login through the protocol side's WebUI (NapCat or LLBot). Adding a feature is documented in docs/GUIDE.md; this package does not hard-code any deployment's playbook."
+  },
+  "status": {
+    "running": "running",
+    "stopped": "stopped",
+    "features": "features enabled"
+  }
+}

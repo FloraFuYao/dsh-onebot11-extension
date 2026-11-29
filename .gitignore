@@ -1,0 +1,28 @@
+# 依赖
+node_modules/
+pnpm-lock.yaml
+
+# 构建产物
+dist/
+build/
+*.tsbuildinfo
+
+# 本地配置（含 token，绝不入库）
+config.local.*
+*.local.json
+.env
+.env.*
+
+# 运行数据
+logs/
+*.log
+data/
+.cache/
+.scratch/
+coverage/
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini

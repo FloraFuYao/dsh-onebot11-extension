@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "channel": {},
+  "admins": [],
+  "features": {
+    "persona": {
+      "enabled": true,
+      "botName": "小助手",
+      "persona": ""
+    },
+    "diagnostics": { "enabled": true },
+    "messaging": { "enabled": true, "access": "admin" },
+    "admin": { "enabled": true, "access": "admin" },
+    "group": { "enabled": true, "access": "admin" },
+    "chat": {
+      "enabled": false,
+      "privateReply": true,
+      "groupAt": true,
+      "groupName": true,
+      "groupKeyword": false,
+      "aliases": [],
+      "keywords": [],
+      "groupsAllow": [],
+      "groupsDeny": [],
+      "cooldownSeconds": 30,
+      "historyLimit": 6,
+      "maxReplyChars": 400,
+      "quoteReply": true,
+      "workspace": ""
+    },
+    "keyword-reply": {
+      "enabled": false,
+      "access": "everyone",
+      "rules": [{ "match": "在吗", "reply": "在的，需要什么？" }],
+      "cooldownSeconds": 30,
+      "maxPerGroupMinute": 3
+    },
+    "napcat-login": {
+      "enabled": false,
+      "access": "admin",
+      "provider": "napcat",
+      "webuiUrl": "",
+      "token": "",
+      "qrcodePath": ""
+    },
+    "like-proxy": {
+      "enabled": false,
+      "access": "admin",
+      "endpoint": "",
+      "token": ""
+    }
+  }
+}

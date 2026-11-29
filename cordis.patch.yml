@@ -1,0 +1,48 @@
+# dsh-onebot11-extension bundle patch.
+#
+# One Host row. Behavior when both packages are installed:
+#   - `channel` left empty  -> reuse the running dsh-onebot11-backend connection
+#   - `channel.backends`    -> this package owns its own connection instead
+#   - `channel.mode: own`   -> same, explicitly
+#
+# `admins` is one list for the whole app; each feature then says who may use it
+# (`access: admin | everyone`) in the settings card.
+- insert:
+    - id: onebot11-extension
+      name: dsh-onebot11-extension
+      config:
+        # Empty on purpose: reuse the channel package rather than asking for the
+        # same backend twice.
+        channel: {}
+        admins: []
+        features:
+          persona:
+            enabled: true
+            botName: 小助手
+          messaging:
+            enabled: true
+          admin:
+            enabled: true
+          group:
+            enabled: true
+          # 会话路由：默认关。要它自己聊天就把 enabled 改成 true，
+          # 四个"要不要理"的开关在设置页里调（这里是默认值）。
+          chat:
+            enabled: false
+            privateReply: true
+            groupAt: true
+            groupName: true
+            groupKeyword: false
+            # 群范围：白名单留空 = 所有群；黑名单优先。
+            groupsAllow: []
+            groupsDeny: []
+          keyword-reply:
+            enabled: false
+            rules:
+              - match: 在吗
+                reply: 在的，需要什么？
+            cooldownSeconds: 30
+            maxPerGroupMinute: 3
+          like-proxy:
+            enabled: false
+            endpoint: ''

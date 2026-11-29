@@ -1,0 +1,11 @@
+{
+  "meta": {
+    "title": "OneBot 11 扩展",
+    "description": "在 OneBot 11 通道之上做会话、人设与可单独开关的功能：会话路由（收到消息接进 DSH 会话，由模型自己用工具回话）、人设与安全底线、群管与名片赞、协议端重登（NapCat / LLBot 的 WebUI）。怎么加功能写在 docs/GUIDE.md 里；本包不写死任何一个部署的玩法。"
+  },
+  "status": {
+    "running": "运行中",
+    "stopped": "已停止",
+    "features": "已启用功能"
+  }
+}

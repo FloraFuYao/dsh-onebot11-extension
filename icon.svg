@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" width="36" height="36" role="img" aria-label="OneBot 11 extension">
+  <g fill="none" stroke="#4b8ce8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M7 21.5c3.6-2.6 7.2-2.6 10.8 0s7.2 2.6 10.8 0"/>
+    <path d="M7 14.5c3.6-2.6 7.2-2.6 10.8 0s7.2 2.6 10.8 0" opacity="0.55"/>
+  </g>
+  <circle cx="18" cy="27.4" r="2.4" fill="#4b8ce8"/>
+</svg>
